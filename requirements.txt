@@ -1,0 +1,12 @@
+langchain
+langgraph
+langchain-groq
+langchain-openai
+langchain-community
+gradio
+python-dotenv
+requests
+faiss-cpu
+sentence-transformers
+pysqlite3
+langsmith[claude-agent-sdk]
